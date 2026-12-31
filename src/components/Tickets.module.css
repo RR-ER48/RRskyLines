@@ -1,0 +1,76 @@
+.ticket {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 2.5rem 3rem;
+  color: #e2e8f0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+  margin-bottom: 2rem;
+}
+.ticket:hover {
+  /* transform: translateY(-4px); */
+  border-color: #0ea5e9;
+}
+.message {
+  color: #cbd5e1;
+  font-size: 1.4rem;
+  margin: 2rem 0;
+}
+
+.route {
+  display: flex;
+  align-items: center;
+  /* justify-content: space-between; */
+  gap: 15rem;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.divider {
+  border-top: 2px dashed #475569;
+  margin: 1rem -3rem 2.5rem;
+}
+.route span,
+.details span {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+
+.route h2 {
+  color: #f8fafc;
+  font-size: 2.5rem;
+  margin-top: 0.8rem;
+  text-transform: capitalize;
+}
+/* .details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+} */
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+.details p {
+  color: #f8fafc;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 0.8rem;
+  text-transform: capitalize;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #475569;
+  margin-top: 2.5rem;
+  padding-top: 1.8rem;
+  color: #38bdf8;
+  font-size: 1.2rem;
+}

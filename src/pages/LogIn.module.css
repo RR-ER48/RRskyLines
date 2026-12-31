@@ -1,0 +1,41 @@
+.form {
+  border-radius: 7px;
+  width: 50%;
+  margin: auto;
+  padding: 2.5rem 4rem;
+  background-color: var(--bg-card);
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.form div label {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.form div input,
+textarea {
+  width: 100%;
+  padding: 0.8rem 1.2rem;
+  font-family: inherit;
+  font-size: 1.6rem;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--text-primary);
+  transition: all 0.2s;
+}
+
+.btnLogin {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  padding: 0.8rem 2rem;
+  border-radius: 7px;
+}
