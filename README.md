@@ -1,19 +1,66 @@
-# React + Vite
+# RRskyLines
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+RRskyLines is a flight booking web application built with React.js. It allows users to explore flight information, view flight details, and book flight tickets through a simple and user-friendly interface.
 
-Currently, two official plugins are available:
+## 🚀Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+-User Authentication: Login and logout functionality.
 
-## React Compiler
+-Flight Search: Search and explore available flight information.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+-Flight Details: View detailed information about flights.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+-Ticket Booking: Book flight tickets by entering passenger details.
 
-## Expanding the ESLint configuration
+-My Bookings: View your booked flight tickets.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-Booking History: Keep track of previous bookings.
+
+-Responsive Design: Clean and user-friendly interface.
+
+## 🛠️ Technologies Used
+
+-React.js
+
+-JavaScript (ES6+)
+
+-React Router
+
+-CSS Modules
+
+-Context API
+
+-Aviationstack API
+
+-Vite
+
+## 📸 Project Overview
+
+RRskyLines is a flight booking application that offers users a simple and convenient way to explore flights and manage their travel bookings.
+
+- Search and explore flight information.
+- View detailed flight information.
+- Check departure and arrival details.
+- Explore airline information.
+- Browse available flight details.
+- Book flight tickets by entering passenger information.
+- Select passenger titles and enter personal details.
+- View booking confirmations.
+- Access personal booking information.
+- Manage and review previous bookings.
+- Navigate between different sections of the application.
+- Enjoy a clean and user-friendly booking experience.
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](./screenshots/Screenshot (309).png)
+
+### Bookings/Ticket Bookings
+
+![Booking Tickets](./screenshots/Screenshot (310).png)
+
+### Bookings/Booked Tickets
+
+![Booked Ticket](./screenshots/Screenshot (311).png)

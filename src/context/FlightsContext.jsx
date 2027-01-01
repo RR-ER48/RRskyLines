@@ -3,7 +3,7 @@ import { useLocalStorageState } from "../components/useLocalStorage";
 
 const FlightContext = createContext();
 const BASE_URL = "https://api.aviationstack.com";
-const API_KEY = "97678673823583169fb6bdb5cdb377fd";
+const API_KEY = "1b9aa416df1e99eed142d46ea67d8196";
 function FlightProvider({ children }) {
   const [flightData, setFlightData] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
