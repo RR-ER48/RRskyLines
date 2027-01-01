@@ -55,12 +55,12 @@ RRskyLines is a flight booking application that offers users a simple and conven
 
 ### Home Page
 
-![Home Page](./screenshots/homepage.png)
+![Home Page](./public/screenshots/homepage.png)
 
-### Bookings/Ticket Bookings
+### Booking/Booking tickets
 
-![Booking Tickets](./screenshots/booking.png)
+![Booking Tickets](./public/screenshots/booking.png)
 
-### Bookings/Booked Tickets
+### Booking/Booked tickets
 
-![Booked Ticket](./screenshots/booked.png)
+![Booked Ticket](./public/screenshots/booked.png)
